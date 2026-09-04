@@ -10,9 +10,7 @@ backend/formula_visualizations.png
 backend/daily_production_logs.csv
 backend/drillhole_data.csv
 
-# Node & Python caches
-frontend/node_modules/
-frontend/.next/
+# Python caches
 backend/venv/
 backend/__pycache__/
 *.pyc
@@ -20,3 +18,43 @@ backend/__pycache__/
 # Environment secrets
 .env
 .env.local
+
+# dependencies
+frontend//node_modules
+frontend//.pnp
+frontend/.pnp.*
+frontend/.yarn/*
+frontend/!.yarn/patches
+frontend/!.yarn/plugins
+frontend/!.yarn/releases
+frontend/!.yarn/versions
+
+# testing
+frontend//coverage
+
+# next.js
+frontend//.next/
+frontend//out/
+
+# production
+frontend//build
+
+# misc
+frontend/.DS_Store
+frontend/*.pem
+
+# debug
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+frontend/.env*
+
+# vercel
+frontend/.vercel
+
+# typescript
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
