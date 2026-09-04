@@ -1,0 +1,22 @@
+# personal reference files (GitHub pe nahi jayengi, laptop pe rahengi)
+*.pdf
+*.mp3
+make_pdf.py
+Formulae in Graph.png
+Project Screenshots/
+backend/formula_visualizations.png
+
+# datasets
+backend/daily_production_logs.csv
+backend/drillhole_data.csv
+
+# Node & Python caches
+frontend/node_modules/
+frontend/.next/
+backend/venv/
+backend/__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+.env.local

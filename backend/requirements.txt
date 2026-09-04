@@ -1,0 +1,14 @@
+# Data Science & Machine Learning
+numpy
+pandas
+scikit-learn
+joblib
+
+# Geospatial processing (for satellite data logic)
+rasterio
+geopandas
+
+# Backend API
+fastapi
+uvicorn
+pydantic
