@@ -9,11 +9,19 @@ backend/formula_visualizations.png
 # datasets
 backend/daily_production_logs.csv
 backend/drillhole_data.csv
+backend/daily_production_logs_backup.csv
+backend/drillhole_data_backup.csv
 
 # Python caches
 backend/venv/
 backend/__pycache__/
 *.pyc
+
+# Models
+backend/model_A_features.pkl
+backend/model_B_features.pkl
+backend/model_grade_predictor.pkl
+backend/model_shortfall_predictor.pkl
 
 # Environment secrets
 .env

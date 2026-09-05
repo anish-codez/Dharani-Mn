@@ -3,7 +3,7 @@ Dharani-Mn | Phase 1: Synthetic Dataset Generator
 Generates geologically & operationally realistic data for
 Dongri Buzurg Manganese Mine, Bhandara (MOIL Limited).
 
-Author: Anish Dubey | Hackathon: Smart India Hackathon 2026
+Author: Dharani-Mn Team | MOIL SIH Hackathon
 """
 
 import numpy as np
